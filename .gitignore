@@ -1,0 +1,26 @@
+# --- Sensitive Data & Secrets ---
+.env
+*.pem
+*.key
+
+# --- Package Managers / Dependencies ---
+node_modules/
+vendor/
+.venv/
+env/
+
+# --- Operating System Files ---
+.DS_Store
+Thumbs.db
+
+# --- Build Outputs & Logs ---
+dist/
+build/
+*.log
+npm-debug.log*
+
+# --- IDE & Text Editor Settings ---
+.vscode/
+.idea/
+*.suo
+*.ntvs*
