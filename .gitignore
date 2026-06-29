@@ -24,3 +24,7 @@ npm-debug.log*
 .idea/
 *.suo
 *.ntvs*
+
+# Ignore all __pycache__ directories recursively
+__pycache__/
+venv/
